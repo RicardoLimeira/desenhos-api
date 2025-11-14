@@ -80,11 +80,12 @@ Você pode alterar aqui conforme a API que escolheu.
 └── styles.css
 
 
+
 ---
 
 ## 📸 Demonstração
 
-*(Adicione aqui prints do seu projeto depois de subir os arquivos.)*
+<img width="1875" height="866" alt="Captura de tela 2025-11-14 174741" src="https://github.com/user-attachments/assets/6d952228-df8a-4e27-a7eb-9c7873e1b8a3" />
 
 ---
 
